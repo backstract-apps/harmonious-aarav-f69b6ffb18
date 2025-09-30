@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: harmonious-aarav-f69b6ffb18-srv
+spec:
+  selector:
+    app: harmonious-aarav-f69b6ffb18
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
